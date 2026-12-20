@@ -1,5 +1,3 @@
-# Brute Force DIO
-
 # 🔐 Ataque de Brute Force, Enumeração e Análise de Tráfego em Ambiente Controlado
 
 Projeto desenvolvido para o desafio **"Criando um Ataque de Brute Force de Senhas com Medusa e Kali Linux"**, parte do **Bootcamp Santander Cibersegurança do Zero à Prática** na [DIO](https://www.dio.me).
