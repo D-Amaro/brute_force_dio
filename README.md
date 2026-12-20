@@ -104,5 +104,3 @@ Para proteger ambientes reais contra os vetores explorados neste laboratório, r
 └── images/          # (Opcional) Capturas de tela dos comandos e evidências
 ```
 ```
-
-Se quiser ajustar algum detalhe, adicionar os nomes exatos dos seus arquivos/prints ou incluir a legenda das imagens no README, é só me avisar!
