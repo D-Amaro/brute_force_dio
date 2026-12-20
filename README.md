@@ -95,12 +95,3 @@ Para proteger ambientes reais contra os vetores explorados neste laboratório, r
 
 ---
 
-## 📁 Estrutura Sugerida do Repositório
-
-```text
-.
-├── README.md
-├── wordlists/       # (Opcional) Wordlists customizadas utilizadas nos testes
-└── images/          # (Opcional) Capturas de tela dos comandos e evidências
-```
-```
